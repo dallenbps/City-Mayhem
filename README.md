@@ -2,7 +2,7 @@
 Crush your opponent as you race to control the city in the newest installment of City Mayhem! 
 
 # Gameplay
-![Intense Battle](Gameplay.jpg)
+![](Gameplay.png)
 
 # Instructions
 City Mayhem is a multi-player game. Player 1 is the red car and is controlled with the 'arrow' keys. Use the 'space bar' to shoot up to 5 bullets at a time. Player 2 is the green car. He uses the 'wasd' keys to move and 'c' to shoot. The blue tiles act as a speed boost while the edges of the map act as a barrier. The first player to shoot the other one wins!
